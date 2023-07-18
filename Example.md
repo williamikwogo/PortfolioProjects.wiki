@@ -1,0 +1,4 @@
+#  Welcome to the PortfolioProjects wiki!
+See my image below 
+![William professional picture](https://github.com/williamikwogo/PortfolioProjects/assets/78581480/0b8d9b5d-667c-43d8-b078-b2ae8fef402b)## 
+
